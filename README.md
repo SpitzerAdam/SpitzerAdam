@@ -1,16 +1,44 @@
-## Hi there 👋
+# Portfolio Template
 
-<!--
-**SpitzerAdam/SpitzerAdam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+Write a short introduction here. Include who you are, what you do, and what you want people to know first.
 
-Here are some ideas to get you started:
+## Interests
+- Add your main interests here
+- Add another interest here
+- Add a third interest here
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+### Project 1
+- **Name:**
+- **Description:**
+- **Tech / Focus:**
+- **Status:**
+
+### Project 2
+- **Name:**
+- **Description:**
+- **Tech / Focus:**
+- **Status:**
+
+## Future Projects
+### Idea 1
+- **Name:**
+- **Description:**
+- **Why it matters:**
+- **Planned start:**
+
+### Idea 2
+- **Name:**
+- **Description:**
+- **Why it matters:**
+- **Planned start:**
+
+## Skills
+List the tools, languages, and areas you want to highlight.
+
+## Contact
+- Email:
+- LinkedIn:
+- GitHub:
+- Portfolio / Website:
